@@ -1,0 +1,20 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.tsbuildinfo.*
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/**/__pycache__/
+*.py[cod]
+
+# Local configuration
+.env
+backend/.env
+
+# IDE and OS
+.vscode/
+.idea/
+Thumbs.db

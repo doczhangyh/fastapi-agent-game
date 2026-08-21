@@ -1,0 +1,1 @@
+"""Animal Arcade FastAPI application."""
